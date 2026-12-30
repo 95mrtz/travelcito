@@ -1,41 +1,41 @@
 # ✈️ Travelcito
 
-Asistente de viaje para organizar lo que necesitás llevar. Permite crear múltiples listas de equipaje según el tipo de viaje, con categorías predefinidas y seguimiento de ítems.
+A travel assistant to organize what you need to pack. Create multiple packing lists by trip type, with predefined categories and item tracking.
 
-## Propósito
+## Purpose
 
-Simplificar la preparación del equipaje con listas reutilizables y categorizadas, disponibles offline y persistidas entre sesiones.
+Simplify trip preparation with reusable, categorized packing lists — available offline and persisted between sessions.
 
-## Tecnologías
+## Tech Stack
 
-- **React 19** — UI con hooks y Context API
-- **TypeScript 5.6** — tipado estricto, sin `any`
-- **Vite 6** — build tool y dev server
-- **Tailwind CSS v4** — estilos utility-first con dark mode
-- **React Router DOM v7** — navegación entre pantallas
-- **lucide-react** — íconos
+- **React 19** 
+- **TypeScript 5.6**
+- **Vite 6** 
+- **Tailwind CSS v4**
+- **React Router DOM v7** 
+- **lucide-react** 
 
-## Funcionalidades
+## Features
 
-- Selección de tipo de viaje: Mochilero o Con Valija
-- Hasta 5 listas por tipo, con nombre personalizado
-- Categorías predefinidas (ropa, documentos, higiene, etc.)
-- Agregar y eliminar ítems por categoría
-- Marcar ítems como empacados con barra de progreso
-- Dark mode automático (detecta preferencia del sistema)
-- Persistencia en `localStorage`
+- Trip type selection: Backpacker or Luggage
+- Up to 5 lists per type, with a custom name
+- Predefined categories (clothing, documents, toiletries, etc.)
+- Add and remove items per category
+- Mark items as packed with a progress bar
+- Auto dark mode (detects system preference)
+- Persistence via `localStorage`
 
-## Correr el proyecto
+## Getting Started
 
 ```bash
-# Instalar dependencias
+# Install dependencies
 npm install
 
 # Dev server
 npm run dev
 
-# Build de producción
+# Production build
 npm run build
 ```
 
-Requiere Node.js 18+.
+Requires Node.js 18+.
